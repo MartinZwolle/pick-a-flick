@@ -9,7 +9,7 @@ services:
       PICKAFLICK_CONFIG: /config/config.yaml
       PICKAFLICK_DATA_DIR: /data
     env_file:
-      - .env
+      - ${STACK_ENV_FILE:-.env}
     volumes:
       - ./config.yaml:/config/config.yaml:ro
       - /opt/pick-a-flick/data:/data
